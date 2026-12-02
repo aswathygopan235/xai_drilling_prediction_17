@@ -8,9 +8,9 @@
 
 [View docs here](https://xai-drilling-prediction-17.onrender.com/docs)
 
-#### UI app
+<!-- #### UI app
 
-[Try ui app here](https://xai-drilling-prediction-deploy-ui-963074352354.europe-west2.run.app/app)
+[Try ui app here](https://xai-drilling-prediction-deploy-ui-963074352354.europe-west2.run.app/app) -->
 
 ## Introduction
 
